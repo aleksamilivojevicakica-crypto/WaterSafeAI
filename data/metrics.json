@@ -1,0 +1,72 @@
+{
+  "target": "Next-calendar-day mean turbidity (FNU)",
+  "rows": {
+    "train": 3226,
+    "validation": 950,
+    "test": 764,
+    "total": 4940
+  },
+  "periods": {
+    "train": "2020\u20132023",
+    "validation": "2024",
+    "test": "2025"
+  },
+  "validation_metrics": {
+    "Persistence baseline": {
+      "mae": 4.243,
+      "rmse": 13.778,
+      "r2": 0.533
+    },
+    "Linear Regression": {
+      "mae": 3.095,
+      "rmse": 11.609,
+      "r2": 0.669
+    },
+    "Random Forest": {
+      "mae": 3.506,
+      "rmse": 12.584,
+      "r2": 0.61
+    },
+    "Gradient Boosting": {
+      "mae": 3.403,
+      "rmse": 12.454,
+      "r2": 0.618
+    },
+    "XGBoost": {
+      "mae": 3.316,
+      "rmse": 12.181,
+      "r2": 0.635
+    }
+  },
+  "test_metrics": {
+    "Persistence baseline": {
+      "mae": 4.52,
+      "rmse": 19.654,
+      "r2": 0.353
+    },
+    "Linear Regression": {
+      "mae": 3.68,
+      "rmse": 18.828,
+      "r2": 0.406
+    },
+    "Random Forest": {
+      "mae": 3.725,
+      "rmse": 17.119,
+      "r2": 0.509
+    },
+    "Gradient Boosting": {
+      "mae": 3.67,
+      "rmse": 17.11,
+      "r2": 0.509
+    },
+    "XGBoost": {
+      "mae": 3.793,
+      "rmse": 17.266,
+      "r2": 0.5
+    }
+  },
+  "winner": "Linear Regression",
+  "best_ml": "Linear Regression",
+  "interval_abs_error_80": 1.8880190313623555,
+  "test_interval_coverage": 0.7827225130890052
+}
